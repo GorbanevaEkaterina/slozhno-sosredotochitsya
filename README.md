@@ -1,1 +1,1 @@
-https://github.com/GorbanevaEkaterina/slozhno-sosredotochitsya
+https://gorbanevaekaterina.github.io/slozhno-sosredotochitsya/
